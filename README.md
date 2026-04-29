@@ -175,7 +175,7 @@ class MahboobAlam:
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mahboob--alam01-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahboob-alam01)
-[![Gmail](https://img.shields.io/badge/Gmail-hi.alam1740@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hi.alam1740@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-hi.alam1740@gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alam.official2027@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-mahboob--alam02-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahboob-alam02)
 
 </div>
