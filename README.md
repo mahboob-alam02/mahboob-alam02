@@ -139,19 +139,22 @@
 ```python
 class MahboobAlam:
     def __init__(self):
-        self.role        = "EEE Student + AI/ML Enthusiast"
-        self.learning    = [
+        self.role = "EEE Student + AI/ML Enthusiast"
+
+        self.learning = [
             "Deep Learning & Neural Networks",
             "TinyML — Running ML on microcontrollers",
             "Data Structures & Algorithms (DSA)",
             "Embedded AI for real-world systems",
         ]
-        self.building    = [
+
+        self.building = [
             "AI-powered embedded systems",
             "Intelligent sensor fusion projects",
             "ML projects from EEE problem space",
         ]
-        self.goal        = "Merge EEE + AI to build intelligent hardware"
+
+        self.goal = "Merge EEE + AI to build intelligent hardware"
 
     def __str__(self):
         return "Building at the intersection of circuits and intelligence."
